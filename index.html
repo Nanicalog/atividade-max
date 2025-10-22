@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Monitor Inteligente</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Monitor Inteligente de Temperatura e Umidade</h1>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#leituras">Leituras</a>
+        <a href="#historico">Histórico</a>
+        <a href="#config">Configurações</a>
+    </nav>
+    <div class="content" id="leituras">
+        <div class="card">
+            <h2>Leituras Atuais</h2>
+            <p><strong>Temperatura:</strong> 24.5°C</p>
+            <p><strong>Umidade:</strong> 58%</p>
+        </div>
+    </div>
+
+    <div class="content" id="historico">
+        <div class="card">
+            <h2>Histórico de Leituras</h2>
+            <p>🌡️ 23.9°C | 💧 60% - 20/10/2025 - 14:00</p>
+            <p>🌡️ 24.1°C | 💧 59% - 20/10/2025 - 15:00</p>
+            <p>🌡️ 24.3°C | 💧 58% - 20/10/2025 - 16:00</p>
+        </div>
+    </div>
+
+    <div class="content" id="config">
+        <div class="card">
+            <h2>Configurações</h2>
+            <p>Em breve você poderá configurar alertas, unidades e muito mais.</p>
+            <button>Salvar Configurações</button>
+        </div>
+    </div>
+
+    /* <!-- Vídeo de fundo em tela cheia -->
+    <video autoplay muted loop id="videoFundo">
+        <source src="https://cdn.cosmos.so/86b22f8c-496c-4195-8547-510fbb034524.mp4" type="video/mp4">
+    </video>
+
+    <footer>
+        <p>&copy; 2025 Monitor Inteligente - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
